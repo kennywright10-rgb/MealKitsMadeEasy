@@ -119,7 +119,9 @@ section{padding:88px 0;scroll-margin-top:64px}
 .method .head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:56px}
 .method .head img{border-radius:6px;aspect-ratio:4/3;object-fit:cover;width:100%}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
-.step{background:#fff;border:1px solid var(--line);border-radius:6px;padding:28px 24px}
+.step{background:#fff;border:1px solid var(--line);border-radius:6px;padding:28px 24px;display:flex;flex-direction:column}
+.step p{flex:1}
+.step-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;margin-top:20px;border:1px solid var(--line)}
 .step::before{counter-increment:s;content:counter(s);font-family:var(--serif);font-size:46px;color:var(--sage-deep);line-height:1;display:block;margin-bottom:12px}
 .step h3{font-size:21px;margin-bottom:8px}
 .step p{margin:0;font-size:15px;color:var(--muted)}
@@ -238,6 +240,7 @@ footer .brand{color:#fff}
   .step{display:grid;grid-template-columns:40px 1fr;column-gap:10px;padding:18px 18px 18px 14px}
   .step::before{grid-row:1/3;font-size:38px;margin:0;text-align:center}
   .step h3{font-size:19px;margin-bottom:4px}
+  .step-img{grid-column:1/-1;margin-top:14px}
 
   .inside .intro{margin-bottom:22px}
   .swipe{display:block;text-align:center;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--forest-2);margin:0 0 12px}
@@ -344,10 +347,10 @@ footer .brand{color:#fff}
       <img src="images/meal-kit-casserole.jpg" alt="A finished casserole next to the bagged meal kit it was made from" loading="lazy">
     </div>
     <div class="steps">
-      <div class="step"><h3>Pick four recipes</h3><p>Choose four dinners each month. Mix chicken, beef, pork and seafood so the freezer never gets boring.</p></div>
-      <div class="step"><h3>Bags are numbered</h3><p>Every recipe is written bag by bag. Bag 1, Bag 2, Bag 3. Fill them, wrap them together, and freeze.</p></div>
-      <div class="step"><h3>Make multiples of each</h3><p>One for dinner tonight, four for later. You are already chopping and measuring, so making the extra kits goes fast.</p></div>
-      <div class="step"><h3>Thaw and cook</h3><p>Pull a kit the night before or thaw it in warm water in 15 to 20 minutes. The prep is already done.</p></div>
+      <div class="step"><h3>Pick four recipes</h3><p>Choose four dinners each month. Mix chicken, beef, pork and seafood so the freezer never gets boring.</p><img class="step-img" src="images/method/step-1-calendar.jpg" width="800" height="600" alt="A monthly dinner calendar with the Sunday prep days circled" loading="lazy"></div>
+      <div class="step"><h3>Bags are numbered</h3><p>Every recipe is written bag by bag. Bag 1, Bag 2, Bag 3. Fill them, wrap them together, and freeze.</p><img class="step-img" src="images/method/step-2-numbered-bags.jpg" width="800" height="600" alt="A recipe page listing Bag 1 through Bag 4 for Shrimp Etouffee" loading="lazy"></div>
+      <div class="step"><h3>Make multiples of each</h3><p>One for dinner tonight, four for later. You are already chopping and measuring, so making the extra kits goes fast.</p><img class="step-img" src="images/method/step-3-meal-kits.jpg" width="800" height="600" alt="Filled and labeled freezer bags for one meal kit on a cutting board" loading="lazy"></div>
+      <div class="step"><h3>Thaw and cook</h3><p>Pull a kit the night before or thaw it in warm water in 15 to 20 minutes. The prep is already done.</p><img class="step-img" src="images/method/step-4-shrimp-etouffee.jpg" width="800" height="600" alt="A finished bowl of Shrimp Etouffee over rice" loading="lazy"></div>
     </div>
   </div>
 </section>
