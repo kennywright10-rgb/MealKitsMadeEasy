@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#c9dacd">
 <title>Meal Kits Made Easy | The Dinner A'Fare Cookbook by Stephanie Wright</title>
-<meta name="description" content="Meal Kits Made Easy is the freezer meal cookbook from Dinner A'Fare. More than 120 family favorites from 20 years and over 1 million dinners. Available in hardcover and paperback.">
+<meta name="description" content="Meal Kits Made Easy is the freezer meal cookbook from Dinner A'Fare. More than 130 family favorites from 20 years and over 1 million dinners. Available in hardcover and paperback.">
 <link rel="canonical" href="https://www.mealkitsmadeeasy.com/">
 <meta property="og:type" content="book">
 <meta property="og:title" content="Meal Kits Made Easy | The Dinner A'Fare Cookbook">
-<meta property="og:description" content="Stock your freezer with family size dinners. More than 120 recipes from 20 years of Dinner A'Fare.">
+<meta property="og:description" content="Stock your freezer with family size dinners. More than 130 recipes from 20 years of Dinner A'Fare.">
 <meta property="og:url" content="https://www.mealkitsmadeeasy.com/">
 <meta property="og:image" content="https://www.mealkitsmadeeasy.com/images/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
   "@type": "Book",
   "name": "Meal Kits Made Easy",
   "alternateName": "Meal Kits Made Easy: A Guide to Easy, Freezable Family Meals",
-  "author": { "@type": "Person", "name": "Stephanie Wright" },
+  "author": { "@type": "Person", "name": "Stephanie Wright", "sameAs": ["https://www.instagram.com/mealkitsmadeeasy/", "https://www.facebook.com/dinnerafare"] },
   "inLanguage": "en",
   "genre": "Cooking",
   "copyrightYear": 2025,
@@ -127,6 +127,7 @@ section{padding:88px 0;scroll-margin-top:64px}
 /* inside */
 .inside{background:var(--sage-soft)}
 .inside .intro{max-width:640px;margin-bottom:44px}
+.peek{font-size:30px;margin:0 0 22px}
 .chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .chap{background:#fff;border-radius:6px;padding:28px;border:1px solid var(--line)}
 .chap h3{font-size:26px;margin-bottom:10px}
@@ -139,11 +140,12 @@ section{padding:88px 0;scroll-margin-top:64px}
 .gallery .wide img{aspect-ratio:2/1}
 
 /* story */
-.story .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.story .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.story img{position:sticky;top:96px}
 .story img{border-radius:6px;aspect-ratio:4/5;object-fit:cover;width:100%}
-.timeline{list-style:none;padding:0;margin:28px 0 0}
-.timeline li{display:grid;grid-template-columns:76px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
-.timeline b{font-family:var(--serif);font-size:24px;font-weight:500;color:var(--forest-2)}
+.story-text{margin-top:20px}
+.story-text p{margin:0 0 16px;color:#3a4a42}
+.story-text p.lead{color:#3a4a42}
 blockquote{margin:36px 0 0;padding:0 0 0 22px;border-left:3px solid var(--sage-deep);font-family:var(--serif);font-style:italic;font-size:21px;color:var(--forest);line-height:1.45}
 blockquote cite{display:block;font-family:var(--sans);font-style:normal;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-top:12px;color:var(--muted)}
 
@@ -157,8 +159,12 @@ blockquote cite{display:block;font-family:var(--sans);font-style:normal;font-siz
 .format .btn{width:100%}
 .price{font-family:var(--serif);font-size:34px;color:var(--forest);margin-top:8px}
 .price s{font-size:18px;color:var(--muted);margin-right:6px}
-.press{background:#fff;border-bottom:1px solid var(--line);padding:22px 0;text-align:center;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.press b{color:var(--forest);font-weight:600;margin:0 10px;white-space:nowrap}
+.press{background:#fff;border-bottom:1px solid var(--line);padding:30px 0 34px;text-align:center}
+.press p{margin:0 0 18px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.logos{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:22px 56px}
+.logos img{height:40px;width:auto}
+.logos li:nth-child(3) img{height:44px;border-radius:4px}
+.logos .sq img{height:68px}
 
 /* faq */
 .faq .wrap{max-width:780px}
@@ -174,6 +180,13 @@ footer{background:var(--forest);color:#d5e2d9;padding:44px 0;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
 footer a{color:#fff}
 footer .brand{color:#fff}
+.social{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
+.social span{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#a9c2b2;margin-right:4px}
+.social a{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 16px;text-decoration:none;font-weight:600;font-size:14px;color:#fff;transition:.2s}
+.social a:hover{background:#fff;color:var(--forest)}
+.social a small{font-weight:400;font-size:12px;opacity:.8}
+.social a.buylink{border-color:transparent;text-decoration:underline;padding-left:6px}
+.social a.buylink:hover{background:transparent;color:#fff}
 
 @media (max-width:900px){
   section{padding:64px 0}
@@ -213,8 +226,11 @@ footer .brand{color:#fff}
   .stats .wrap{gap:18px 12px}
   .stats b{font-size:28px}
   .stats span{font-size:10.5px;letter-spacing:.1em}
-  .press{padding:16px 0;font-size:11px;line-height:2}
-  .press b{margin:0 6px}
+  .press{padding:24px 0 26px}
+  .press p{font-size:11px;margin-bottom:16px}
+  .logos{display:grid;grid-template-columns:1fr 1fr;gap:20px 18px;justify-items:center}
+  .logos img{height:26px;max-width:100%}
+  .logos .sq img{height:58px}
 
   .method .head{gap:24px;margin-bottom:28px}
   .method .head img{aspect-ratio:16/10}
@@ -233,9 +249,8 @@ footer .brand{color:#fff}
 
   .story .wrap{gap:26px}
   .story img{aspect-ratio:16/10}
-  .timeline{margin-top:18px}
-  .timeline li{grid-template-columns:58px 1fr;gap:10px;font-size:15px}
-  .timeline b{font-size:21px}
+  .story-text{margin-top:14px}
+  .story img{position:static}
   blockquote{font-size:19px;margin-top:26px}
 
   .buy p.lead{margin-bottom:26px}
@@ -245,6 +260,9 @@ footer .brand{color:#fff}
   summary{font-size:19px;padding:4px 0}
   details{padding:16px 0}
   footer{padding:32px 0 calc(96px + env(safe-area-inset-bottom))}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+  .social span{width:100%}
+  .social a.buylink{display:none}
 
   .buybar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(251,250,246,.97);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .25s ease;box-shadow:0 -8px 24px -12px rgba(20,50,35,.35)}
   .buybar.show{transform:none}
@@ -299,11 +317,21 @@ footer .brand{color:#fff}
     <div><b>20</b><span>Years in business</span></div>
     <div><b>100,000+</b><span>Customers served</span></div>
     <div><b>1 Million+</b><span>Dinners made</span></div>
-    <div><b>120+</b><span>Recipes in the book</span></div>
+    <div><b>130+</b><span>Recipes in the book</span></div>
   </div>
 </div>
 
-<div class="press"><div class="wrap">Dinner A'Fare was featured in <b>Southern Living</b> <b>The Atlanta Journal-Constitution</b> <b>StyleBlueprint</b> <b>Piedmont Review</b></div></div>
+<div class="press">
+  <div class="wrap">
+    <p>Dinner A'Fare was featured in</p>
+    <ul class="logos">
+      <li><img src="images/press/southern-living.webp" width="568" height="120" alt="Southern Living" loading="lazy"></li>
+      <li><img src="images/press/ajc.webp" width="584" height="120" alt="The Atlanta Journal-Constitution" loading="lazy"></li>
+      <li><img src="images/press/styleblueprint.webp" width="381" height="120" alt="StyleBlueprint" loading="lazy"></li>
+      <li class="sq"><img src="images/press/fox5-good-day-atlanta.webp" width="180" height="180" alt="FOX 5 Good Day Atlanta" loading="lazy"></li>
+    </ul>
+  </div>
+</div>
 
 <section class="method" id="method">
   <div class="wrap">
@@ -317,8 +345,8 @@ footer .brand{color:#fff}
     </div>
     <div class="steps">
       <div class="step"><h3>Pick four recipes</h3><p>Choose four dinners each month. Mix chicken, beef, pork and seafood so the freezer never gets boring.</p></div>
-      <div class="step"><h3>Make five of each</h3><p>One for dinner tonight, four for later. You are already chopping and measuring, so the extra kits go fast.</p></div>
-      <div class="step"><h3>Bag it by number</h3><p>Every recipe is written bag by bag. Bag 1, Bag 2, Bag 3. Fill them, tuck them together, and freeze.</p></div>
+      <div class="step"><h3>Bags are numbered</h3><p>Every recipe is written bag by bag. Bag 1, Bag 2, Bag 3. Fill them, wrap them together, and freeze.</p></div>
+      <div class="step"><h3>Make multiples of each</h3><p>One for dinner tonight, four for later. You are already chopping and measuring, so making the extra kits goes fast.</p></div>
       <div class="step"><h3>Thaw and cook</h3><p>Pull a kit the night before or thaw it in warm water in 15 to 20 minutes. The prep is already done.</p></div>
     </div>
   </div>
@@ -329,8 +357,9 @@ footer .brand{color:#fff}
     <div class="intro">
       <p class="eyebrow">Inside the Book</p>
       <h2>Six chapters of customer favorites</h2>
-      <p class="lead">These are the dinners people ordered over and over. Each one lists how many it serves, how long it takes, and exactly what goes in each bag. Every chapter opens with freezing tips for that protein.</p>
+      <p class="lead">These are the dinners our customers ordered over and over. Each one lists how many it serves, how long it takes, and exactly what goes in each bag. Every chapter opens with freezing tips for that protein.</p>
     </div>
+    <h3 class="peek">Sneak Peek</h3>
     <p class="swipe">Swipe to see all six &rarr;</p>
     <div class="chapters">
       <div class="chap"><h3>Poultry</h3><ul><li>Chicken Francese</li><li>Blackened Chicken Tacos with Chipotle Ranch</li><li>Poppyseed Chicken</li><li>Firecracker Chicken</li></ul></div>
@@ -356,14 +385,14 @@ footer .brand{color:#fff}
     <img src="images/enchiladas-verde.jpg" alt="Ingredients for Chicken Enchiladas Verde laid out for assembly" loading="lazy">
     <div>
       <p class="eyebrow">Our Story</p>
-      <h2>Twenty years of getting families to the table</h2>
-      <p class="lead">My husband Ken and I opened Dinner A'Fare in Cumming, Georgia in 2004. Our goal never changed: get families together around the dinner table without the stress of figuring out what to make.</p>
-      <ul class="timeline">
-        <li><b>2004</b><span>We open as a meal assembly kitchen. Customers move from station to station putting together family size dinners, often with a glass of wine in hand.</span></li>
-        <li><b>2009</b><span>In the middle of the Great Recession we pivot. We start making the meal kits ourselves and delivering them to our customers at home.</span></li>
-        <li><b>2024</b><span>After 20 years, more than 100,000 customers and over a million dinners, we close the kitchen.</span></li>
-        <li><b>2025</b><span>The recipes get a second life. Meal Kits Made Easy puts our most popular dinners in your hands.</span></li>
-      </ul>
+      <h2>Twenty years of listening to our customers</h2>
+      <div class="story-text">
+        <p class="lead">My husband Ken and I opened Dinner A'Fare in Cumming, Georgia in 2004 with one simple goal: get families around the dinner table without the stress of figuring out what to make.</p>
+        <p>In the beginning, our customers came into the kitchen and moved from station to station, putting together a week of family size dinners, usually with a glass of wine in hand.</p>
+        <p>As life got busier, they told us they wanted dinner to be even easier. So we listened. We started making the meal kits ourselves and bringing them right to their door.</p>
+        <p>That is how we ran the business for twenty years. When tastes changed, our menu changed with them. We kept up with the food trends our customers were excited about, kept new dishes coming, and paid attention to every request.</p>
+        <p>The recipes in this book are the ones that stuck. They are the dinners our customers ordered over and over, and now they are yours.</p>
+      </div>
       <blockquote>My love of food has always been about how it brings people together.<cite>Stephanie Wright</cite></blockquote>
     </div>
   </div>
@@ -410,7 +439,12 @@ footer .brand{color:#fff}
 <footer>
   <div class="wrap">
     <div><span class="brand">Meal Kits Made Easy</span><br>&copy; 2025 Stephanie Wright. All rights reserved.</div>
-    <div><a href="#buy">Buy the book</a></div>
+    <nav class="social" aria-label="Social media">
+      <span>Follow along</span>
+      <a href="https://www.instagram.com/mealkitsmadeeasy/" target="_blank" rel="noopener">Instagram <small>@mealkitsmadeeasy</small></a>
+      <a href="https://www.facebook.com/dinnerafare" target="_blank" rel="noopener">Facebook <small>Dinner A'Fare</small></a>
+      <a class="buylink" href="#buy">Buy the book</a>
+    </nav>
   </div>
 </footer>
 
@@ -427,6 +461,17 @@ footer .brand{color:#fff}
   new IntersectionObserver(function(e){seen.cta=e[0].isIntersecting||e[0].boundingClientRect.top>0;upd()}).observe(cta);
   new IntersectionObserver(function(e){seen.buy=e[0].isIntersecting;upd()}).observe(buy);
 })();
+
+// In-page links: scroll with script so they also work in preview panes and in-app browsers
+document.addEventListener('click',function(ev){
+  var a=ev.target.closest&&ev.target.closest('a[href^="#"]');
+  if(!a)return;
+  var t=document.getElementById(a.getAttribute('href').slice(1));
+  if(!t)return;
+  ev.preventDefault();
+  var y=t.getBoundingClientRect().top+window.pageYOffset-(document.querySelector('.nav').offsetHeight||0);
+  try{window.scrollTo({top:y,behavior:'smooth'})}catch(e){window.scrollTo(0,y)}
+});
 </script>
 
 </body>
